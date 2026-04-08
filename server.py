@@ -12,8 +12,6 @@ from sklearn.svm import SVC
 app = Flask(__name__)
 CORS(app)
 
-# --- PASTE YOUR API KEY HERE ---
-VT_API_KEY = "8ee233ecca0db9f1d2919cb2ea30d4bf093a4af733bc539cb87abbe9a91cecfc"
 
 # Global variables
 vectorizer = None
